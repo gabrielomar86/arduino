@@ -1,0 +1,23 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Certificates and private keys
+*.p12
+*.pfx
+*.pem
+*.key
+*.jks
+
+# Arduino build output
+*.hex
+*.elf
+*.o
+build/
+
+# Python
+__pycache__/
+*.py[cod]
